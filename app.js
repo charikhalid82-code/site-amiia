@@ -6,8 +6,8 @@
 const DEFAULT_SITE_CONFIG = {
   orgSubFr: "Association Marocaine pour l'Innovation en Intelligence Artificielle",
   orgSubAr: "الجمعية المغربية للابتكار في الذكاء الاصطناعي",
-  heroBadgeFr: "🇲🇦 Fondée le 18 Juillet 2026 • Rabat, Maroc",
-  heroBadgeAr: "🇲🇦 تأسست في 18 يوليوز 2026 • الرباط، المغرب",
+  heroBadgeFr: "Fondée le 18 Juillet 2026 • Rabat, Maroc",
+  heroBadgeAr: "تأسست في 18 يوليوز 2026 • الرباط، المغرب",
   heroTitleFr: "Démocratiser l'Intelligence Artificielle éthique et souveraine au Maroc",
   heroTitleAr: "نشر ثقافة الذكاء الاصطناعي الأخلاقي والسيادي بالمغرب",
   heroDescFr: "L'AMIIA fédère les « Amiianautes », chercheurs, auditeurs, entrepreneurs et jeunes talents autour de la formation pratique, de la gouvernance IA et de l'innovation territoriale.",
